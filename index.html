@@ -35,6 +35,22 @@
       color: #fff;
       text-align: center;
     }
+    .carousel {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    overflow: hidden;
+  }
+  .carousel img {
+    width: 100%;
+    display: none;
+    transition: opacity 0.5s ease-in-out;
+  }
+  .carousel img.active {
+    display: block;
+  }
+
   </style>
 </head>
 <body>
@@ -56,6 +72,16 @@
     <h2>About Me</h2>
     <p>I’m a proactive problem-solver with a passion for web development, communication, and ethical psychology. I build apps, draft documents, and donate all profits to birds so i'm broke and homeless.</p>
   </section>
+
+  <section id="bird-carousel">
+  <h2>Bird Gallery</h2>
+  <div class="carousel">
+    <img src="bird1.jpg" alt="Bird 1" class="active">
+    <img src="bird2.jpg" alt="Bird 2">
+    <img src="bird3.jpg" alt="Bird 3">
+  </div>
+</section>
+
 
   <section id="projects">
     <h2>Recent Projects</h2>
